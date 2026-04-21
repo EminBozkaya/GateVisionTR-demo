@@ -1,0 +1,38 @@
+<appSettings>
+
+	<!-- =====================================================================
+	     KURULUM TALİMATI
+	     Bu dosyayı kopyalayıp "User.config" olarak yeniden adlandırın,
+	     ardından aşağıdaki değerleri kendi ortamınıza göre doldurun.
+	     User.config asla git'e eklenmez (.gitignore ile korunur).
+	     ===================================================================== -->
+
+	<!-- KAMERA BAĞLANTI ADRESLERİ
+	     Desteklenen RTSP URL formatları:
+	       rtsp://<kullanıcı>:<şifre>@<ip>:<port>/cam/realmonitor?channel=1&subtype=0
+	       rtsp://<ip>/user=<kullanıcı>_password=<şifre>_channel=1_stream=0.sdp?real_stream
+	     Tek kamera kullanıyorsanız RtspUrl_OUT'u boş bırakabilir veya silebilirsiniz. -->
+	<add key="RtspUrl_IN"  value="rtsp://admin:SIFRENIZ@192.168.X.X:554/cam/realmonitor?channel=1&amp;subtype=0" />
+	<add key="RtspUrl_OUT" value="rtsp://admin:SIFRENIZ@192.168.X.X:554/cam/realmonitor?channel=1&amp;subtype=0" />
+
+	<!-- TESİS / SITE BİLGİLERİ
+	     Uygulama başlıklarında ve telif hakkı bilgisinde görünür.
+	     Boş bırakılırsa varsayılan "Plaka Tanıma Sistemi" başlığı kullanılır. -->
+	<add key="SiteCode" value="ABC" />
+	<add key="SiteName" value="Örnek Site Adı" />
+
+	<!-- YÖNETİCİ GİRİŞ BİLGİLERİ
+	     Admin paneline giriş için kullanılır (LoginForm). -->
+	<add key="Username" value="admin" />
+	<add key="Password" value="GUCLU_BIR_SIFRE" />
+
+	<!-- SÜPER YÖNETİCİ ŞİFRESİ
+	     Kayıt silme / temizleme işlemlerinde istenir (SystemLogs, VehicleIORecords). -->
+	<add key="SuperAdminPassword" value="GUCLU_BIR_SIFRE" />
+
+	<!-- SİSTEM PARAMETRESİ ŞİFRESİ
+	     Sistem parametrelerini ekleme, düzenleme ve silme işlemlerinde istenir
+	     (SystemParametersForm). Yukarıdaki şifrelerden bağımsız tutabilirsiniz. -->
+	<add key="SystemParamPassword" value="GUCLU_BIR_SIFRE" />
+
+</appSettings>
